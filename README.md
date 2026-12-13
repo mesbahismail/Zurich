@@ -10,6 +10,8 @@
 > **Enjoying this freebie?** [Support us with a donation on PayPal](https://paypal.me/mesbahlab). Your tip keeps designs free for everyone.
 <!-- /mesbah-lab-credit -->
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmesbahismail%2FZurich)
+
 Next.js App Router wedding photography portfolio using React, MUI Joy, and
 shadcn/ui with Tailwind CSS 4. The portfolio uses a warm editorial style, fluid typography, and responsive layouts.
 Fonts are installed locally through Fontsource, so builds do not fetch Google Fonts.
